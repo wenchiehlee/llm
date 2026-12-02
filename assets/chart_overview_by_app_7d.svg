@@ -13,36 +13,36 @@
 <text x="59" y="115" text-anchor="end" font-size="10" font-family="Arial,sans-serif" fill="#666">160</text>
 <line x1="65" y1="55" x2="880" y2="55" stroke="#EEEEEE" stroke-width="1"/>
 <text x="59" y="59" text-anchor="end" font-size="10" font-family="Arial,sans-serif" fill="#666">200</text>
-<rect x="88.3" y="311.2" width="69.9" height="23.8" fill="#1A6CF7"/>
-<rect x="88.3" y="134.8" width="69.9" height="176.4" fill="#F7931A"/>
-<text x="123.2" y="351" text-anchor="middle" font-size="10" font-family="Arial,sans-serif" fill="#666">11/26</text>
-<rect x="204.7" y="302.8" width="69.9" height="32.2" fill="#1A6CF7"/>
-<rect x="204.7" y="262.2" width="69.9" height="40.6" fill="#00C2A0"/>
-<rect x="204.7" y="241.2" width="69.9" height="21.0" fill="#A456F0"/>
-<text x="239.6" y="351" text-anchor="middle" font-size="10" font-family="Arial,sans-serif" fill="#666">11/27</text>
-<rect x="321.1" y="260.8" width="69.9" height="74.2" fill="#1A6CF7"/>
-<rect x="321.1" y="220.2" width="69.9" height="40.6" fill="#00C2A0"/>
-<rect x="321.1" y="209.0" width="69.9" height="11.2" fill="#A456F0"/>
-<text x="356.1" y="351" text-anchor="middle" font-size="10" font-family="Arial,sans-serif" fill="#666">11/28</text>
-<rect x="437.6" y="330.8" width="69.9" height="4.2" fill="#1A6CF7"/>
-<rect x="437.6" y="294.4" width="69.9" height="36.4" fill="#00C2A0"/>
-<rect x="437.6" y="283.2" width="69.9" height="11.2" fill="#A456F0"/>
-<text x="472.5" y="351" text-anchor="middle" font-size="10" font-family="Arial,sans-serif" fill="#666">11/29</text>
-<rect x="554.0" y="196.4" width="69.9" height="138.6" fill="#1A6CF7"/>
-<rect x="554.0" y="108.2" width="69.9" height="88.2" fill="#00C2A0"/>
-<rect x="554.0" y="97.0" width="69.9" height="11.2" fill="#A456F0"/>
-<text x="588.9" y="351" text-anchor="middle" font-size="10" font-family="Arial,sans-serif" fill="#666">11/30</text>
-<rect x="670.4" y="322.4" width="69.9" height="12.6" fill="#1A6CF7"/>
-<rect x="670.4" y="276.2" width="69.9" height="46.2" fill="#00C2A0"/>
-<rect x="670.4" y="265.0" width="69.9" height="11.2" fill="#A456F0"/>
-<text x="705.4" y="351" text-anchor="middle" font-size="10" font-family="Arial,sans-serif" fill="#666">12/01</text>
-<text x="821.8" y="351" text-anchor="middle" font-size="10" font-family="Arial,sans-serif" fill="#666">12/02</text>
+<rect x="88.3" y="294.4" width="69.9" height="40.6" fill="#1A6CF7"/>
+<rect x="88.3" y="262.2" width="69.9" height="32.2" fill="#00C2A0"/>
+<rect x="88.3" y="241.2" width="69.9" height="21.0" fill="#F7931A"/>
+<text x="123.2" y="351" text-anchor="middle" font-size="10" font-family="Arial,sans-serif" fill="#666">11/27</text>
+<rect x="204.7" y="294.4" width="69.9" height="40.6" fill="#1A6CF7"/>
+<rect x="204.7" y="220.2" width="69.9" height="74.2" fill="#00C2A0"/>
+<rect x="204.7" y="209.0" width="69.9" height="11.2" fill="#F7931A"/>
+<text x="239.6" y="351" text-anchor="middle" font-size="10" font-family="Arial,sans-serif" fill="#666">11/28</text>
+<rect x="321.1" y="298.6" width="69.9" height="36.4" fill="#1A6CF7"/>
+<rect x="321.1" y="294.4" width="69.9" height="4.2" fill="#00C2A0"/>
+<rect x="321.1" y="283.2" width="69.9" height="11.2" fill="#F7931A"/>
+<text x="356.1" y="351" text-anchor="middle" font-size="10" font-family="Arial,sans-serif" fill="#666">11/29</text>
+<rect x="437.6" y="246.8" width="69.9" height="88.2" fill="#1A6CF7"/>
+<rect x="437.6" y="108.2" width="69.9" height="138.6" fill="#00C2A0"/>
+<rect x="437.6" y="97.0" width="69.9" height="11.2" fill="#F7931A"/>
+<text x="472.5" y="351" text-anchor="middle" font-size="10" font-family="Arial,sans-serif" fill="#666">11/30</text>
+<rect x="554.0" y="288.8" width="69.9" height="46.2" fill="#1A6CF7"/>
+<rect x="554.0" y="276.2" width="69.9" height="12.6" fill="#00C2A0"/>
+<rect x="554.0" y="265.0" width="69.9" height="11.2" fill="#F7931A"/>
+<text x="588.9" y="351" text-anchor="middle" font-size="10" font-family="Arial,sans-serif" fill="#666">12/01</text>
+<rect x="670.4" y="293.0" width="69.9" height="42.0" fill="#1A6CF7"/>
+<rect x="670.4" y="276.2" width="69.9" height="16.8" fill="#00C2A0"/>
+<rect x="670.4" y="265.0" width="69.9" height="11.2" fill="#F7931A"/>
+<text x="705.4" y="351" text-anchor="middle" font-size="10" font-family="Arial,sans-serif" fill="#666">12/02</text>
+<rect x="786.9" y="330.8" width="69.9" height="4.2" fill="#00C2A0"/>
+<text x="821.8" y="351" text-anchor="middle" font-size="10" font-family="Arial,sans-serif" fill="#666">12/03</text>
 <rect x="65" y="370" width="10" height="10" rx="2" fill="#1A6CF7"/>
-<text x="81" y="379" font-size="11" font-family="Arial,sans-serif" fill="#444">whisper-transcription</text>
-<rect x="237" y="370" width="10" height="10" rx="2" fill="#00C2A0"/>
-<text x="253" y="379" font-size="11" font-family="Arial,sans-serif" fill="#444">GoogleAlertManager</text>
+<text x="81" y="379" font-size="11" font-family="Arial,sans-serif" fill="#444">GoogleAlertManager</text>
+<rect x="216" y="370" width="10" height="10" rx="2" fill="#00C2A0"/>
+<text x="232" y="379" font-size="11" font-family="Arial,sans-serif" fill="#444">whisper-transcription</text>
 <rect x="388" y="370" width="10" height="10" rx="2" fill="#F7931A"/>
-<text x="404" y="379" font-size="11" font-family="Arial,sans-serif" fill="#444">skill-youtube-channel-srt-keyframe-extract</text>
-<rect x="707" y="370" width="10" height="10" rx="2" fill="#A456F0"/>
-<text x="723" y="379" font-size="11" font-family="Arial,sans-serif" fill="#444">CompanyInfo</text>
+<text x="404" y="379" font-size="11" font-family="Arial,sans-serif" fill="#444">CompanyInfo</text>
 </svg>
