@@ -18,11 +18,11 @@
 
 ## API Usage Statistics
 
-*Powered by [Amplitude Analytics](https://amplitude.com) · Updated: 2026-12-06 09:14 CST*
+*Powered by [Amplitude Analytics](https://amplitude.com) · Updated: 2026-12-06 17:28 CST*
 
 ![](https://img.shields.io/badge/Past_365_Calendar_Days-28380-black)
-![](https://img.shields.io/badge/Last_7_Calendar_Days-853-blue)
-![](https://img.shields.io/badge/Today-110-green)
+![](https://img.shields.io/badge/Last_7_Calendar_Days-899-blue)
+![](https://img.shields.io/badge/Today-156-green)
 
 *Periods use the Amplitude project timezone: past 365 calendar dates, the last 7 calendar dates, and today (a partial day). Events without `app_name` are shown as `(missing app_name)`. Duration is omitted until the API query can be reported accurately.*
 
@@ -42,14 +42,14 @@
 |--------|------------------------|--------------------|-------|-------------|
 | Draft Passed | 10 | 0 | 0 | Saved powerful model cost. |
 | Judge Replaced | 83 | 0 | 0 | Corrected by powerful model. |
-| Fallback (Error) | 3031 | 274 | 34 | Automatic fallback to Gemini. |
+| Fallback (Error) | 3031 | 299 | 59 | Automatic fallback to Gemini. |
 | NAS Reflection | 71 | 0 | 0 | App used draft_provider='codex'; draft+judge ran entirely on NAS via gemini-cli. |
 
 #### Smart Routing by Application
 
 | App | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-----|------------------------|--------------------|-------|
-| GoogleAlertManager | 2185 | 250 | 30 |
+| GoogleAlertManager | 2185 | 275 | 55 |
 | CompanyInfo | 965 | 24 | 4 |
 | InvestorEvents | 29 | 0 | 0 |
 | ConceptStocks | 16 | 0 | 0 |
@@ -59,7 +59,7 @@
 
 | Model | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------|------------------------|--------------------|-------|
-| `gemini-2.5-flash` | 15552 | 589 | 98 |
+| `gemini-2.5-flash` | 15552 | 635 | 144 |
 | `gemini-2.0-flash` | 10 | 0 | 0 |
 | `gemini-2.5-flash-lite` | 3 | 0 | 0 |
 
@@ -67,8 +67,8 @@
 
 | Application | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------------|------------------------|--------------------|-------|
-| GoogleAlertManager | 12432 | 256 | 31 |
-| skill-youtube-channel-srt-keyframe-extract | 2204 | 309 | 63 |
+| GoogleAlertManager | 12432 | 281 | 56 |
+| skill-youtube-channel-srt-keyframe-extract | 2204 | 330 | 84 |
 | CompanyInfo | 821 | 24 | 4 |
 | ConceptStocks | 32 | 0 | 0 |
 | InvestorEvents | 29 | 0 | 0 |
