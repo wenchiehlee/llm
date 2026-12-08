@@ -13,34 +13,33 @@
 <text x="59" y="115" text-anchor="end" font-size="10" font-family="Arial,sans-serif" fill="#666">240</text>
 <line x1="65" y1="55" x2="880" y2="55" stroke="#EEEEEE" stroke-width="1"/>
 <text x="59" y="59" text-anchor="end" font-size="10" font-family="Arial,sans-serif" fill="#666">300</text>
-<rect x="88.3" y="303.3" width="69.9" height="31.7" fill="#1A6CF7"/>
-<rect x="88.3" y="292.1" width="69.9" height="11.2" fill="#00C2A0"/>
-<rect x="88.3" y="288.3" width="69.9" height="3.7" fill="#F7931A"/>
-<text x="123.2" y="351" text-anchor="middle" font-size="10" font-family="Arial,sans-serif" fill="#666">12/02</text>
-<rect x="204.7" y="271.5" width="69.9" height="63.5" fill="#1A6CF7"/>
-<rect x="204.7" y="221.1" width="69.9" height="50.4" fill="#00C2A0"/>
-<rect x="204.7" y="216.5" width="69.9" height="4.7" fill="#F7931A"/>
-<text x="239.6" y="351" text-anchor="middle" font-size="10" font-family="Arial,sans-serif" fill="#666">12/03</text>
-<rect x="321.1" y="185.7" width="69.9" height="149.3" fill="#1A6CF7"/>
-<rect x="321.1" y="155.8" width="69.9" height="29.9" fill="#00C2A0"/>
-<rect x="321.1" y="153.9" width="69.9" height="1.9" fill="#F7931A"/>
-<text x="356.1" y="351" text-anchor="middle" font-size="10" font-family="Arial,sans-serif" fill="#666">12/04</text>
-<rect x="437.6" y="218.3" width="69.9" height="116.7" fill="#1A6CF7"/>
-<rect x="437.6" y="198.7" width="69.9" height="19.6" fill="#00C2A0"/>
-<rect x="437.6" y="193.1" width="69.9" height="5.6" fill="#F7931A"/>
-<text x="472.5" y="351" text-anchor="middle" font-size="10" font-family="Arial,sans-serif" fill="#666">12/05</text>
-<rect x="554.0" y="180.1" width="69.9" height="154.9" fill="#1A6CF7"/>
-<rect x="554.0" y="171.7" width="69.9" height="8.4" fill="#00C2A0"/>
-<rect x="554.0" y="163.3" width="69.9" height="8.4" fill="#F7931A"/>
-<text x="588.9" y="351" text-anchor="middle" font-size="10" font-family="Arial,sans-serif" fill="#666">12/06</text>
-<rect x="670.4" y="202.5" width="69.9" height="132.5" fill="#1A6CF7"/>
-<rect x="670.4" y="184.7" width="69.9" height="17.7" fill="#00C2A0"/>
-<rect x="670.4" y="180.1" width="69.9" height="4.7" fill="#F7931A"/>
-<text x="705.4" y="351" text-anchor="middle" font-size="10" font-family="Arial,sans-serif" fill="#666">12/07</text>
-<rect x="786.9" y="251.9" width="69.9" height="83.1" fill="#1A6CF7"/>
-<rect x="786.9" y="182.9" width="69.9" height="69.1" fill="#00C2A0"/>
-<rect x="786.9" y="176.3" width="69.9" height="6.5" fill="#F7931A"/>
-<text x="821.8" y="351" text-anchor="middle" font-size="10" font-family="Arial,sans-serif" fill="#666">12/08</text>
+<rect x="88.3" y="271.5" width="69.9" height="63.5" fill="#1A6CF7"/>
+<rect x="88.3" y="221.1" width="69.9" height="50.4" fill="#00C2A0"/>
+<rect x="88.3" y="216.5" width="69.9" height="4.7" fill="#F7931A"/>
+<text x="123.2" y="351" text-anchor="middle" font-size="10" font-family="Arial,sans-serif" fill="#666">12/03</text>
+<rect x="204.7" y="185.7" width="69.9" height="149.3" fill="#1A6CF7"/>
+<rect x="204.7" y="155.8" width="69.9" height="29.9" fill="#00C2A0"/>
+<rect x="204.7" y="153.9" width="69.9" height="1.9" fill="#F7931A"/>
+<text x="239.6" y="351" text-anchor="middle" font-size="10" font-family="Arial,sans-serif" fill="#666">12/04</text>
+<rect x="321.1" y="218.3" width="69.9" height="116.7" fill="#1A6CF7"/>
+<rect x="321.1" y="198.7" width="69.9" height="19.6" fill="#00C2A0"/>
+<rect x="321.1" y="193.1" width="69.9" height="5.6" fill="#F7931A"/>
+<text x="356.1" y="351" text-anchor="middle" font-size="10" font-family="Arial,sans-serif" fill="#666">12/05</text>
+<rect x="437.6" y="180.1" width="69.9" height="154.9" fill="#1A6CF7"/>
+<rect x="437.6" y="171.7" width="69.9" height="8.4" fill="#00C2A0"/>
+<rect x="437.6" y="163.3" width="69.9" height="8.4" fill="#F7931A"/>
+<text x="472.5" y="351" text-anchor="middle" font-size="10" font-family="Arial,sans-serif" fill="#666">12/06</text>
+<rect x="554.0" y="202.5" width="69.9" height="132.5" fill="#1A6CF7"/>
+<rect x="554.0" y="184.7" width="69.9" height="17.7" fill="#00C2A0"/>
+<rect x="554.0" y="180.1" width="69.9" height="4.7" fill="#F7931A"/>
+<text x="588.9" y="351" text-anchor="middle" font-size="10" font-family="Arial,sans-serif" fill="#666">12/07</text>
+<rect x="670.4" y="247.3" width="69.9" height="87.7" fill="#1A6CF7"/>
+<rect x="670.4" y="140.9" width="69.9" height="106.4" fill="#00C2A0"/>
+<rect x="670.4" y="134.3" width="69.9" height="6.5" fill="#F7931A"/>
+<text x="705.4" y="351" text-anchor="middle" font-size="10" font-family="Arial,sans-serif" fill="#666">12/08</text>
+<rect x="786.9" y="331.3" width="69.9" height="3.7" fill="#1A6CF7"/>
+<rect x="786.9" y="327.5" width="69.9" height="3.7" fill="#F7931A"/>
+<text x="821.8" y="351" text-anchor="middle" font-size="10" font-family="Arial,sans-serif" fill="#666">12/09</text>
 <rect x="65" y="370" width="10" height="10" rx="2" fill="#1A6CF7"/>
 <text x="81" y="379" font-size="11" font-family="Arial,sans-serif" fill="#444">gemini-2.5-flash</text>
 <rect x="202" y="370" width="10" height="10" rx="2" fill="#00C2A0"/>
