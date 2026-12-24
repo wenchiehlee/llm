@@ -3,19 +3,19 @@
 <text x="450" y="34" text-anchor="middle" font-size="14" font-weight="bold" font-family="Arial,sans-serif" fill="#1a1a2e">Events by Model (Past 365 Calendar Days)</text>
 <text x="210" y="71.9" text-anchor="end" font-size="12" font-family="Arial,sans-serif" fill="#333">gemini-2.5-flash</text>
 <rect x="220" y="55" width="610.0" height="26" rx="3" fill="#1A6CF7"/>
-<text x="838.0" y="71.9" font-size="12" font-family="Arial,sans-serif" fill="#444">17021</text>
+<text x="838.0" y="71.9" font-size="12" font-family="Arial,sans-serif" fill="#444">17098</text>
 <text x="210" y="105.9" text-anchor="end" font-size="12" font-family="Arial,sans-serif" fill="#333">baidu/Unlimited-OCR</text>
-<rect x="220" y="89" width="250.3" height="26" rx="3" fill="#00C2A0"/>
-<text x="478.3" y="105.9" font-size="12" font-family="Arial,sans-serif" fill="#444">6983</text>
+<rect x="220" y="89" width="249.2" height="26" rx="3" fill="#00C2A0"/>
+<text x="477.2" y="105.9" font-size="12" font-family="Arial,sans-serif" fill="#444">6984</text>
 <text x="210" y="139.9" text-anchor="end" font-size="12" font-family="Arial,sans-serif" fill="#333">whisper-large-v3</text>
-<rect x="220" y="123" width="159.0" height="26" rx="3" fill="#F7931A"/>
-<text x="387.0" y="139.9" font-size="12" font-family="Arial,sans-serif" fill="#444">4436</text>
+<rect x="220" y="123" width="159.5" height="26" rx="3" fill="#F7931A"/>
+<text x="387.5" y="139.9" font-size="12" font-family="Arial,sans-serif" fill="#444">4472</text>
 <text x="210" y="173.9" text-anchor="end" font-size="12" font-family="Arial,sans-serif" fill="#333">chatgpt-pro</text>
-<rect x="220" y="157" width="66.4" height="26" rx="3" fill="#A456F0"/>
-<text x="294.4" y="173.9" font-size="12" font-family="Arial,sans-serif" fill="#444">1854</text>
+<rect x="220" y="157" width="66.3" height="26" rx="3" fill="#A456F0"/>
+<text x="294.3" y="173.9" font-size="12" font-family="Arial,sans-serif" fill="#444">1859</text>
 <text x="210" y="207.9" text-anchor="end" font-size="12" font-family="Arial,sans-serif" fill="#333">codex</text>
-<rect x="220" y="191" width="22.1" height="26" rx="3" fill="#FF5733"/>
-<text x="250.1" y="207.9" font-size="12" font-family="Arial,sans-serif" fill="#444">616</text>
+<rect x="220" y="191" width="22.0" height="26" rx="3" fill="#FF5733"/>
+<text x="250.0" y="207.9" font-size="12" font-family="Arial,sans-serif" fill="#444">616</text>
 <text x="210" y="241.9" text-anchor="end" font-size="12" font-family="Arial,sans-serif" fill="#333">mlx-gemma4</text>
 <rect x="220" y="225" width="2.8" height="26" rx="3" fill="#20B2AA"/>
 <text x="230.8" y="241.9" font-size="12" font-family="Arial,sans-serif" fill="#444">79</text>
