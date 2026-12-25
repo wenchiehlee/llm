@@ -18,11 +18,11 @@
 
 ## API Usage Statistics
 
-*Powered by [Amplitude Analytics](https://amplitude.com) · Updated: 2026-12-25 11:22 CST*
+*Powered by [Amplitude Analytics](https://amplitude.com) · Updated: 2026-12-25 19:05 CST*
 
 ![](https://img.shields.io/badge/Past_365_Calendar_Days-31187-black)
-![](https://img.shields.io/badge/Last_7_Calendar_Days-1038-blue)
-![](https://img.shields.io/badge/Today-62-green)
+![](https://img.shields.io/badge/Last_7_Calendar_Days-1054-blue)
+![](https://img.shields.io/badge/Today-78-green)
 
 *Periods use the Amplitude project timezone: past 365 calendar dates, the last 7 calendar dates, and today (a partial day). Events without `app_name` are shown as `(missing app_name)`. Duration is omitted until the API query can be reported accurately.*
 
@@ -42,14 +42,14 @@
 |--------|------------------------|--------------------|-------|-------------|
 | Draft Passed | 10 | 0 | 0 | Saved powerful model cost. |
 | Judge Replaced | 83 | 0 | 0 | Corrected by powerful model. |
-| Fallback (Error) | 3724 | 305 | 18 | Automatic fallback to Gemini. |
+| Fallback (Error) | 3724 | 316 | 29 | Automatic fallback to Gemini. |
 | NAS Reflection | 71 | 0 | 0 | App used draft_provider='codex'; draft+judge ran entirely on NAS via gemini-cli. |
 
 #### Smart Routing by Application
 
 | App | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-----|------------------------|--------------------|-------|
-| GoogleAlertManager | 2802 | 281 | 18 |
+| GoogleAlertManager | 2802 | 292 | 29 |
 | CompanyInfo | 1041 | 24 | 0 |
 | InvestorEvents | 29 | 0 | 0 |
 | ConceptStocks | 16 | 0 | 0 |
@@ -59,7 +59,7 @@
 
 | Model | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------|------------------------|--------------------|-------|
-| `gemini-2.5-flash` | 17098 | 561 | 43 |
+| `gemini-2.5-flash` | 17098 | 572 | 54 |
 | `gemini-2.0-flash` | 10 | 0 | 0 |
 | `gemini-2.5-flash-lite` | 3 | 0 | 0 |
 
@@ -67,7 +67,7 @@
 
 | Application | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------------|------------------------|--------------------|-------|
-| GoogleAlertManager | 13055 | 284 | 18 |
+| GoogleAlertManager | 13055 | 295 | 29 |
 | skill-youtube-channel-srt-keyframe-extract | 3051 | 253 | 25 |
 | CompanyInfo | 897 | 24 | 0 |
 | ConceptStocks | 32 | 0 | 0 |
@@ -149,8 +149,8 @@
 | Model | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------|------------------------|--------------------|-------|
 | `baidu/Unlimited-OCR` | 6984 | 1 | 0 |
-| `whisper-large-v3` | 4472 | 439 | 17 |
-| `mlx-gemma4` | 79 | 0 | 0 |
+| `whisper-large-v3` | 4472 | 440 | 18 |
+| `mlx-gemma4` | 79 | 4 | 4 |
 | `mlx-qwen3` | 44 | 0 | 0 |
 | `mlx-community/whisper-large-v3-turbo` | 15 | 0 | 0 |
 | `whisper-large-v3-turbo` | 6 | 0 | 0 |
@@ -161,9 +161,9 @@
 | Application | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------------|------------------------|--------------------|-------|
 | Baidu-OCR | 6926 | 0 | 0 |
-| whisper-transcription | 3882 | 439 | 17 |
+| whisper-transcription | 3882 | 440 | 18 |
 | whisper-transcription-stage | 579 | 0 | 0 |
-| Synology-Photo-Tagger | 68 | 0 | 0 |
+| Synology-Photo-Tagger | 68 | 4 | 4 |
 | ocr-engine-benchmark | 48 | 0 | 0 |
 | whisper-poc-sample | 33 | 0 | 0 |
 | eval-gemma4 | 26 | 0 | 0 |
@@ -179,9 +179,9 @@
 | Application | Model / Engine | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------------|----------------|------------------------|--------------------|-------|
 | Baidu-OCR | Baidu OCR | 6926 | 0 | 0 |
-| whisper-transcription | whisper-large-v3 | 3861 | 439 | 17 |
+| whisper-transcription | whisper-large-v3 | 3861 | 440 | 18 |
 | whisper-transcription-stage | whisper-large-v3 | 578 | 0 | 0 |
-| Synology-Photo-Tagger | mlx-gemma4 | 59 | 0 | 0 |
+| Synology-Photo-Tagger | mlx-gemma4 | 59 | 4 | 4 |
 | ocr-engine-benchmark | Baidu OCR | 48 | 0 | 0 |
 | whisper-poc-sample | whisper-large-v3 | 33 | 0 | 0 |
 | test-mlx | mlx-qwen3 | 20 | 0 | 0 |
