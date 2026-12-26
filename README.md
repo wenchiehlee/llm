@@ -18,11 +18,11 @@
 
 ## API Usage Statistics
 
-*Powered by [Amplitude Analytics](https://amplitude.com) · Updated: 2026-12-26 07:11 CST*
+*Powered by [Amplitude Analytics](https://amplitude.com) · Updated: 2026-12-26 11:22 CST*
 
 ![](https://img.shields.io/badge/Past_365_Calendar_Days-31319-black)
-![](https://img.shields.io/badge/Last_7_Calendar_Days-976-blue)
-![](https://img.shields.io/badge/Today-47-green)
+![](https://img.shields.io/badge/Last_7_Calendar_Days-983-blue)
+![](https://img.shields.io/badge/Today-54-green)
 
 *Periods use the Amplitude project timezone: past 365 calendar dates, the last 7 calendar dates, and today (a partial day). Events without `app_name` are shown as `(missing app_name)`. Duration is omitted until the API query can be reported accurately.*
 
@@ -59,7 +59,7 @@
 
 | Model | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------|------------------------|--------------------|-------|
-| `gemini-2.5-flash` | 17170 | 544 | 32 |
+| `gemini-2.5-flash` | 17170 | 549 | 37 |
 | `gemini-2.0-flash` | 10 | 0 | 0 |
 | `gemini-2.5-flash-lite` | 3 | 0 | 0 |
 
@@ -68,7 +68,7 @@
 | Application | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------------|------------------------|--------------------|-------|
 | GoogleAlertManager | 13084 | 269 | 6 |
-| skill-youtube-channel-srt-keyframe-extract | 3090 | 251 | 26 |
+| skill-youtube-channel-srt-keyframe-extract | 3090 | 256 | 31 |
 | CompanyInfo | 901 | 24 | 0 |
 | ConceptStocks | 32 | 0 | 0 |
 | InvestorEvents | 29 | 0 | 0 |
@@ -149,7 +149,7 @@
 | Model | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------|------------------------|--------------------|-------|
 | `baidu/Unlimited-OCR` | 6984 | 1 | 0 |
-| `whisper-large-v3` | 4521 | 389 | 13 |
+| `whisper-large-v3` | 4521 | 391 | 15 |
 | `mlx-gemma4` | 83 | 4 | 0 |
 | `mlx-qwen3` | 44 | 0 | 0 |
 | `mlx-community/whisper-large-v3-turbo` | 15 | 0 | 0 |
@@ -161,7 +161,7 @@
 | Application | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------------|------------------------|--------------------|-------|
 | Baidu-OCR | 6926 | 0 | 0 |
-| whisper-transcription | 3931 | 389 | 13 |
+| whisper-transcription | 3931 | 392 | 16 |
 | whisper-transcription-stage | 579 | 0 | 0 |
 | Synology-Photo-Tagger | 72 | 4 | 0 |
 | ocr-engine-benchmark | 48 | 0 | 0 |
@@ -179,7 +179,7 @@
 | Application | Model / Engine | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------------|----------------|------------------------|--------------------|-------|
 | Baidu-OCR | Baidu OCR | 6926 | 0 | 0 |
-| whisper-transcription | whisper-large-v3 | 3910 | 389 | 13 |
+| whisper-transcription | whisper-large-v3 | 3910 | 392 | 16 |
 | whisper-transcription-stage | whisper-large-v3 | 578 | 0 | 0 |
 | Synology-Photo-Tagger | mlx-gemma4 | 63 | 4 | 0 |
 | ocr-engine-benchmark | Baidu OCR | 48 | 0 | 0 |
