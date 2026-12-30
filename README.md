@@ -18,11 +18,11 @@
 
 ## API Usage Statistics
 
-*Powered by [Amplitude Analytics](https://amplitude.com) · Updated: 2026-12-30 17:53 CST*
+*Powered by [Amplitude Analytics](https://amplitude.com) · Updated: 2026-12-31 02:02 CST*
 
-![](https://img.shields.io/badge/Past_365_Calendar_Days-31744-black)
-![](https://img.shields.io/badge/Last_7_Calendar_Days-760-blue)
-![](https://img.shields.io/badge/Today-81-green)
+![](https://img.shields.io/badge/Past_365_Calendar_Days-31816-black)
+![](https://img.shields.io/badge/Last_7_Calendar_Days-643-blue)
+![](https://img.shields.io/badge/Today-9-green)
 
 *Periods use the Amplitude project timezone: past 365 calendar dates, the last 7 calendar dates, and today (a partial day). Events without `app_name` are shown as `(missing app_name)`. Duration is omitted until the API query can be reported accurately.*
 
@@ -42,16 +42,16 @@
 |--------|------------------------|--------------------|-------|-------------|
 | Draft Passed | 10 | 0 | 0 | Saved powerful model cost. |
 | Judge Replaced | 83 | 0 | 0 | Corrected by powerful model. |
-| Fallback (Error) | 3870 | 215 | 35 | Automatic fallback to Gemini. |
+| Fallback (Error) | 3906 | 182 | 0 | Automatic fallback to Gemini. |
 | NAS Reflection | 71 | 0 | 0 | App used draft_provider='codex'; draft+judge ran entirely on NAS via gemini-cli. |
 
 #### Smart Routing by Application
 
 | App | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-----|------------------------|--------------------|-------|
-| GoogleAlertManager | 2928 | 191 | 31 |
-| CompanyInfo | 1061 | 24 | 4 |
-| InvestorEvents | 29 | 0 | 0 |
+| GoogleAlertManager | 2959 | 157 | 0 |
+| CompanyInfo | 1065 | 24 | 0 |
+| InvestorEvents | 30 | 1 | 0 |
 | ConceptStocks | 16 | 0 | 0 |
 
 
@@ -59,7 +59,7 @@
 
 | Model | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------|------------------------|--------------------|-------|
-| `gemini-2.5-flash` | 17424 | 455 | 67 |
+| `gemini-2.5-flash` | 17484 | 392 | 6 |
 | `gemini-2.0-flash` | 10 | 0 | 0 |
 | `gemini-2.5-flash-lite` | 3 | 0 | 0 |
 
@@ -67,11 +67,11 @@
 
 | Application | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------------|------------------------|--------------------|-------|
-| GoogleAlertManager | 13181 | 191 | 31 |
-| skill-youtube-channel-srt-keyframe-extract | 3231 | 240 | 32 |
-| CompanyInfo | 917 | 24 | 4 |
+| GoogleAlertManager | 13212 | 157 | 0 |
+| skill-youtube-channel-srt-keyframe-extract | 3254 | 209 | 6 |
+| CompanyInfo | 921 | 24 | 0 |
 | ConceptStocks | 32 | 0 | 0 |
-| InvestorEvents | 29 | 0 | 0 |
+| InvestorEvents | 31 | 2 | 0 |
 | TAIEX_Finguider_Pro | 25 | 0 | 0 |
 | llm-api | 8 | 0 | 0 |
 | TAIEX_Revenue_History | 5 | 0 | 0 |
@@ -82,11 +82,11 @@
 | debug-probe-app | 1 | 0 | 0 |
 | diagnostic-test | 1 | 0 | 0 |
 
-![](https://img.shields.io/badge/GoogleAlertManager-13181_calls-blue)
-![](https://img.shields.io/badge/skill--youtube--channel--srt--keyframe--extract-3231_calls-green)
-![](https://img.shields.io/badge/CompanyInfo-917_calls-orange)
+![](https://img.shields.io/badge/GoogleAlertManager-13212_calls-blue)
+![](https://img.shields.io/badge/skill--youtube--channel--srt--keyframe--extract-3254_calls-green)
+![](https://img.shields.io/badge/CompanyInfo-921_calls-orange)
 ![](https://img.shields.io/badge/ConceptStocks-32_calls-red)
-![](https://img.shields.io/badge/InvestorEvents-29_calls-purple)
+![](https://img.shields.io/badge/InvestorEvents-31_calls-purple)
 ![](https://img.shields.io/badge/TAIEX_Finguider_Pro-25_calls-yellowgreen)
 ![](https://img.shields.io/badge/llm--api-8_calls-cyan)
 ![](https://img.shields.io/badge/TAIEX_Revenue_History-5_calls-teal)
@@ -102,16 +102,16 @@
 
 | Model | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------|------------------------|--------------------|-------|
-| `chatgpt-pro` | 1892 | 38 | 5 |
+| `chatgpt-pro` | 1898 | 39 | 0 |
 | `codex` | 616 | 0 | 0 |
 
 #### All Applications
 
 | Application | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------------|------------------------|--------------------|-------|
-| CompanyInfo | 1250 | 24 | 4 |
+| CompanyInfo | 1254 | 24 | 0 |
 | whisper-merge-review | 616 | 0 | 0 |
-| skill-youtube-channel-srt-keyframe-extract | 335 | 14 | 1 |
+| skill-youtube-channel-srt-keyframe-extract | 337 | 15 | 0 |
 | TAIEX_Finguider_Pro | 82 | 0 | 0 |
 | GoogleAlertManager | 72 | 0 | 0 |
 | TAIEX_Revenue_History | 33 | 0 | 0 |
@@ -127,9 +127,9 @@
 | TAIEX_Google_Visualizer | 1 | 0 | 0 |
 | debug-probe-app | 1 | 0 | 0 |
 
-![](https://img.shields.io/badge/CompanyInfo-1250_calls-blue)
+![](https://img.shields.io/badge/CompanyInfo-1254_calls-blue)
 ![](https://img.shields.io/badge/whisper--merge--review-616_calls-green)
-![](https://img.shields.io/badge/skill--youtube--channel--srt--keyframe--extract-335_calls-orange)
+![](https://img.shields.io/badge/skill--youtube--channel--srt--keyframe--extract-337_calls-orange)
 ![](https://img.shields.io/badge/TAIEX_Finguider_Pro-82_calls-red)
 ![](https://img.shields.io/badge/GoogleAlertManager-72_calls-purple)
 ![](https://img.shields.io/badge/TAIEX_Revenue_History-33_calls-yellowgreen)
@@ -148,8 +148,8 @@
 
 | Model | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------|------------------------|--------------------|-------|
-| `baidu/Unlimited-OCR` | 6984 | 1 | 0 |
-| `whisper-large-v3` | 4666 | 262 | 9 |
+| `baidu/Unlimited-OCR` | 6984 | 0 | 0 |
+| `whisper-large-v3` | 4672 | 208 | 3 |
 | `mlx-gemma4` | 83 | 4 | 0 |
 | `mlx-qwen3` | 44 | 0 | 0 |
 | `mlx-community/whisper-large-v3-turbo` | 15 | 0 | 0 |
@@ -161,7 +161,7 @@
 | Application | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------------|------------------------|--------------------|-------|
 | Baidu-OCR | 6926 | 0 | 0 |
-| whisper-transcription | 4076 | 262 | 9 |
+| whisper-transcription | 4082 | 208 | 3 |
 | whisper-transcription-stage | 579 | 0 | 0 |
 | Synology-Photo-Tagger | 72 | 4 | 0 |
 | ocr-engine-benchmark | 48 | 0 | 0 |
@@ -172,14 +172,14 @@
 | test-mlx-gemma4 | 5 | 0 | 0 |
 | TAIEX_Finguider_Pro | 4 | 0 | 0 |
 | GoogleAlertManager | 1 | 0 | 0 |
-| Mail-Deck-creditcard | 1 | 1 | 0 |
+| Mail-Deck-creditcard | 1 | 0 | 0 |
 
 #### Application by Model
 
 | Application | Model / Engine | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------------|----------------|------------------------|--------------------|-------|
 | Baidu-OCR | Baidu OCR | 6926 | 0 | 0 |
-| whisper-transcription | whisper-large-v3 | 4055 | 262 | 9 |
+| whisper-transcription | whisper-large-v3 | 4061 | 208 | 3 |
 | whisper-transcription-stage | whisper-large-v3 | 578 | 0 | 0 |
 | Synology-Photo-Tagger | mlx-gemma4 | 63 | 4 | 0 |
 | ocr-engine-benchmark | Baidu OCR | 48 | 0 | 0 |
@@ -195,11 +195,11 @@
 | TAIEX_Finguider_Pro | mlx-gemma4 | 2 | 0 | 0 |
 | TAIEX_Finguider_Pro | mlx-qwen3 | 2 | 0 | 0 |
 | GoogleAlertManager | mlx-qwen3 | 1 | 0 | 0 |
-| Mail-Deck-creditcard | Baidu OCR | 1 | 1 | 0 |
+| Mail-Deck-creditcard | Baidu OCR | 1 | 0 | 0 |
 | whisper-transcription-stage | distil-whisper-large-v3 | 1 | 0 | 0 |
 
 ![](https://img.shields.io/badge/Baidu--OCR-6926_calls-blue)
-![](https://img.shields.io/badge/whisper--transcription-4076_calls-green)
+![](https://img.shields.io/badge/whisper--transcription-4082_calls-green)
 ![](https://img.shields.io/badge/whisper--transcription--stage-579_calls-orange)
 ![](https://img.shields.io/badge/Synology--Photo--Tagger-72_calls-red)
 ![](https://img.shields.io/badge/ocr--engine--benchmark-48_calls-purple)
