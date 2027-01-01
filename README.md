@@ -18,11 +18,11 @@
 
 ## API Usage Statistics
 
-*Powered by [Amplitude Analytics](https://amplitude.com) · Updated: 2027-01-01 06:13 CST*
+*Powered by [Amplitude Analytics](https://amplitude.com) · Updated: 2027-01-01 11:14 CST*
 
 ![](https://img.shields.io/badge/Past_365_Calendar_Days-31973-black)
-![](https://img.shields.io/badge/Last_7_Calendar_Days-678-blue)
-![](https://img.shields.io/badge/Today-65-green)
+![](https://img.shields.io/badge/Last_7_Calendar_Days-682-blue)
+![](https://img.shields.io/badge/Today-69-green)
 
 *Periods use the Amplitude project timezone: past 365 calendar dates, the last 7 calendar dates, and today (a partial day). Events without `app_name` are shown as `(missing app_name)`. Duration is omitted until the API query can be reported accurately.*
 
@@ -59,7 +59,7 @@
 
 | Model | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------|------------------------|--------------------|-------|
-| `gemini-2.5-flash` | 17582 | 426 | 43 |
+| `gemini-2.5-flash` | 17582 | 430 | 47 |
 | `gemini-2.0-flash` | 10 | 0 | 0 |
 | `gemini-2.5-flash-lite` | 3 | 0 | 0 |
 
@@ -68,7 +68,7 @@
 | Application | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------------|------------------------|--------------------|-------|
 | GoogleAlertManager | 13261 | 177 | 16 |
-| skill-youtube-channel-srt-keyframe-extract | 3299 | 223 | 23 |
+| skill-youtube-channel-srt-keyframe-extract | 3299 | 227 | 27 |
 | CompanyInfo | 925 | 24 | 4 |
 | ConceptStocks | 32 | 0 | 0 |
 | InvestorEvents | 31 | 2 | 0 |
