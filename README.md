@@ -1,5 +1,11 @@
 # llm
 
+## 入口
+
+[專案索引](MASTER_INDEX.md) · [函式庫](llm) · [門戶頁面](portal)
+
+## 專案說明
+
 一個統一的 LLM 客戶端函式庫，封裝了 **Gemini API** (具備金鑰輪轉功能)、**LLM-CLI-API-Server** (封裝 `codex-cli` 與 `gemini-cli` 的橋接器) 以及 **MLX** (本地 Apple Silicon 推論)。
 
 ## 🌟 核心特色
