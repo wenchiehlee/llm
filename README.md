@@ -24,11 +24,11 @@
 
 ## API Usage Statistics
 
-*Powered by [Amplitude Analytics](https://amplitude.com) · Updated: 2027-01-02 16:30 CST*
+*Powered by [Amplitude Analytics](https://amplitude.com) · Updated: 2027-01-02 23:50 CST*
 
 ![](https://img.shields.io/badge/Past_365_Calendar_Days-32062-black)
-![](https://img.shields.io/badge/Last_7_Calendar_Days-697-blue)
-![](https://img.shields.io/badge/Today-78-green)
+![](https://img.shields.io/badge/Last_7_Calendar_Days-726-blue)
+![](https://img.shields.io/badge/Today-107-green)
 
 *Periods use the Amplitude project timezone: past 365 calendar dates, the last 7 calendar dates, and today (a partial day). Events without `app_name` are shown as `(missing app_name)`. Duration is omitted until the API query can be reported accurately.*
 
@@ -48,7 +48,7 @@
 |--------|------------------------|--------------------|-------|-------------|
 | Draft Passed | 10 | 0 | 0 | Saved powerful model cost. |
 | Judge Replaced | 83 | 0 | 0 | Corrected by powerful model. |
-| Fallback (Error) | 3980 | 215 | 30 | Automatic fallback to Gemini. |
+| Fallback (Error) | 3980 | 219 | 34 | Automatic fallback to Gemini. |
 | NAS Reflection | 71 | 0 | 0 | App used draft_provider='codex'; draft+judge ran entirely on NAS via gemini-cli. |
 
 #### Smart Routing by Application
@@ -56,7 +56,7 @@
 | App | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-----|------------------------|--------------------|-------|
 | GoogleAlertManager | 3025 | 190 | 26 |
-| CompanyInfo | 1073 | 24 | 4 |
+| CompanyInfo | 1073 | 28 | 8 |
 | InvestorEvents | 30 | 1 | 0 |
 | ConceptStocks | 16 | 0 | 0 |
 
@@ -65,7 +65,7 @@
 
 | Model | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------|------------------------|--------------------|-------|
-| `gemini-2.5-flash` | 17630 | 441 | 60 |
+| `gemini-2.5-flash` | 17630 | 450 | 69 |
 | `gemini-2.0-flash` | 10 | 0 | 0 |
 | `gemini-2.5-flash-lite` | 3 | 0 | 0 |
 
@@ -74,8 +74,8 @@
 | Application | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------------|------------------------|--------------------|-------|
 | GoogleAlertManager | 13278 | 190 | 26 |
-| skill-youtube-channel-srt-keyframe-extract | 3326 | 225 | 30 |
-| CompanyInfo | 929 | 24 | 4 |
+| skill-youtube-channel-srt-keyframe-extract | 3326 | 230 | 35 |
+| CompanyInfo | 929 | 28 | 8 |
 | ConceptStocks | 32 | 0 | 0 |
 | InvestorEvents | 31 | 2 | 0 |
 | TAIEX_Finguider_Pro | 25 | 0 | 0 |
@@ -108,16 +108,16 @@
 
 | Model | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------|------------------------|--------------------|-------|
-| `chatgpt-pro` | 1914 | 43 | 6 |
+| `chatgpt-pro` | 1914 | 48 | 11 |
 | `codex` | 616 | 0 | 0 |
 
 #### All Applications
 
 | Application | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------------|------------------------|--------------------|-------|
-| CompanyInfo | 1262 | 24 | 4 |
+| CompanyInfo | 1262 | 28 | 8 |
 | whisper-merge-review | 616 | 0 | 0 |
-| skill-youtube-channel-srt-keyframe-extract | 345 | 19 | 2 |
+| skill-youtube-channel-srt-keyframe-extract | 345 | 20 | 3 |
 | TAIEX_Finguider_Pro | 82 | 0 | 0 |
 | GoogleAlertManager | 72 | 0 | 0 |
 | TAIEX_Revenue_History | 33 | 0 | 0 |
@@ -155,7 +155,7 @@
 | Model | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------|------------------------|--------------------|-------|
 | `baidu/Unlimited-OCR` | 6984 | 0 | 0 |
-| `whisper-large-v3` | 4753 | 210 | 12 |
+| `whisper-large-v3` | 4753 | 225 | 27 |
 | `mlx-gemma4` | 85 | 2 | 0 |
 | `mlx-qwen3` | 45 | 1 | 0 |
 | `mlx-community/whisper-large-v3-turbo` | 15 | 0 | 0 |
@@ -167,7 +167,7 @@
 | Application | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------------|------------------------|--------------------|-------|
 | Baidu-OCR | 6926 | 0 | 0 |
-| whisper-transcription | 4163 | 210 | 12 |
+| whisper-transcription | 4163 | 225 | 27 |
 | whisper-transcription-stage | 579 | 0 | 0 |
 | Synology-Photo-Tagger | 72 | 0 | 0 |
 | ocr-engine-benchmark | 48 | 0 | 0 |
@@ -186,7 +186,7 @@
 | Application | Model / Engine | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------------|----------------|------------------------|--------------------|-------|
 | Baidu-OCR | Baidu OCR | 6926 | 0 | 0 |
-| whisper-transcription | whisper-large-v3 | 4142 | 210 | 12 |
+| whisper-transcription | whisper-large-v3 | 4142 | 225 | 27 |
 | whisper-transcription-stage | whisper-large-v3 | 578 | 0 | 0 |
 | Synology-Photo-Tagger | mlx-gemma4 | 63 | 0 | 0 |
 | ocr-engine-benchmark | Baidu OCR | 48 | 0 | 0 |
