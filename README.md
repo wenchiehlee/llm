@@ -18,11 +18,11 @@
 
 ## API Usage Statistics
 
-*Powered by [Amplitude Analytics](https://amplitude.com) · Updated: 2027-01-02 04:29 CST*
+*Powered by [Amplitude Analytics](https://amplitude.com) · Updated: 2027-01-02 09:40 CST*
 
 ![](https://img.shields.io/badge/Past_365_Calendar_Days-32062-black)
-![](https://img.shields.io/badge/Last_7_Calendar_Days-646-blue)
-![](https://img.shields.io/badge/Today-27-green)
+![](https://img.shields.io/badge/Last_7_Calendar_Days-668-blue)
+![](https://img.shields.io/badge/Today-49-green)
 
 *Periods use the Amplitude project timezone: past 365 calendar dates, the last 7 calendar dates, and today (a partial day). Events without `app_name` are shown as `(missing app_name)`. Duration is omitted until the API query can be reported accurately.*
 
@@ -42,14 +42,14 @@
 |--------|------------------------|--------------------|-------|-------------|
 | Draft Passed | 10 | 0 | 0 | Saved powerful model cost. |
 | Judge Replaced | 83 | 0 | 0 | Corrected by powerful model. |
-| Fallback (Error) | 3980 | 189 | 4 | Automatic fallback to Gemini. |
+| Fallback (Error) | 3980 | 199 | 14 | Automatic fallback to Gemini. |
 | NAS Reflection | 71 | 0 | 0 | App used draft_provider='codex'; draft+judge ran entirely on NAS via gemini-cli. |
 
 #### Smart Routing by Application
 
 | App | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-----|------------------------|--------------------|-------|
-| GoogleAlertManager | 3025 | 164 | 0 |
+| GoogleAlertManager | 3025 | 174 | 10 |
 | CompanyInfo | 1073 | 24 | 4 |
 | InvestorEvents | 30 | 1 | 0 |
 | ConceptStocks | 16 | 0 | 0 |
@@ -59,7 +59,7 @@
 
 | Model | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------|------------------------|--------------------|-------|
-| `gemini-2.5-flash` | 17630 | 395 | 14 |
+| `gemini-2.5-flash` | 17630 | 416 | 35 |
 | `gemini-2.0-flash` | 10 | 0 | 0 |
 | `gemini-2.5-flash-lite` | 3 | 0 | 0 |
 
@@ -67,8 +67,8 @@
 
 | Application | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------------|------------------------|--------------------|-------|
-| GoogleAlertManager | 13278 | 164 | 0 |
-| skill-youtube-channel-srt-keyframe-extract | 3326 | 205 | 10 |
+| GoogleAlertManager | 13278 | 174 | 10 |
+| skill-youtube-channel-srt-keyframe-extract | 3326 | 216 | 21 |
 | CompanyInfo | 929 | 24 | 4 |
 | ConceptStocks | 32 | 0 | 0 |
 | InvestorEvents | 31 | 2 | 0 |
@@ -102,7 +102,7 @@
 
 | Model | Past 365 Calendar Days | Last 7 Calendar Days | Today |
 |-------|------------------------|--------------------|-------|
-| `chatgpt-pro` | 1914 | 41 | 4 |
+| `chatgpt-pro` | 1914 | 42 | 5 |
 | `codex` | 616 | 0 | 0 |
 
 #### All Applications
@@ -111,7 +111,7 @@
 |-------------|------------------------|--------------------|-------|
 | CompanyInfo | 1262 | 24 | 4 |
 | whisper-merge-review | 616 | 0 | 0 |
-| skill-youtube-channel-srt-keyframe-extract | 345 | 17 | 0 |
+| skill-youtube-channel-srt-keyframe-extract | 345 | 18 | 1 |
 | TAIEX_Finguider_Pro | 82 | 0 | 0 |
 | GoogleAlertManager | 72 | 0 | 0 |
 | TAIEX_Revenue_History | 33 | 0 | 0 |
